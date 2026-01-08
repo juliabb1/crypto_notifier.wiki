@@ -3,7 +3,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>One of the most rewarding parts of developing CryptoNotfiier has been setting up a fully automated CI/CD Pipeline. The goal was to ensure that every change to the codebase is tested, built, and deployed automatically, with as little manual work as possible. The following CI/CD Pipeline covers following process:</p>
+<p>The goal of the CI/CD Pipeline is to ensure that every change to the codebase is tested, built, and deployed automatically, with as little manual work as possible. The following CI/CD Pipeline covers following process:</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:list {"ordered":true} -->
